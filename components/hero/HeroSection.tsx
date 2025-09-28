@@ -70,7 +70,7 @@ export default function HeroSection() {
             transition={{ duration: 5, repeat: Infinity, ease: "linear" }}
             style={{ backgroundSize: "200% 200%" }}
           >
-            John Doe
+            Ahmad Rizal
           </motion.span>
         </motion.h1>
 

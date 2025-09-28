@@ -110,7 +110,7 @@ export default function ProjectsSection() {
   });
 
   return (
-    <section id="projects" className="projects-section py-20 bg-black">
+    <section id="projects" className="projects projects-section py-20 bg-black">
       <div className="container mx-auto px-4">
         <motion.div
           className="text-center mb-16"
