@@ -59,7 +59,7 @@ const LiquidGlassNavbar = () => {
               href="#"
               className="text-2xl font-bold bg-gradient-to-r from-blue-300 to-purple-500 dark:from-blue-400 dark:to-purple-600 bg-clip-text text-transparent drop-shadow-sm"
             >
-              LiquidGlass
+              Ahmad Rizal
             </a>
           </div>
 
